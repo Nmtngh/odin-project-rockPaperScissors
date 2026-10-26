@@ -9,4 +9,4 @@ seluruh kode saya tulis sendiri dan saya jug ada research dengan AI, untuk bagia
 
 itu saja caranya, maaf masih pemula
 
-NOTE: karena masih belum ada gui, gunakan developer tool!
+NOTE: karena masih belum ada gui, gunakan developer tool! dan juga, terkadang saat pertama kali dibuka ada bug, disarankan refresh browser saat pertama kali mulai.
